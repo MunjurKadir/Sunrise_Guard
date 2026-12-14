@@ -4,6 +4,8 @@ SunriseGuard is a JavaFX-based desktop application designed to help users wake u
 
 The application supports multiple countries and locations, making it useful for users in different time zones.
 
+![SunriseGuard Dashboard](screenshots/dashboard.png)
+
 ## Features
 
 ### 1. Smart Fajr Alarm
