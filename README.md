@@ -1,11 +1,10 @@
 # SunriseGuard – Smart Fajr & Sunrise Alarm System
 
-![SunriseGuard Dashboard](screenshots/dashboard.png)
-
 SunriseGuard is a JavaFX-based desktop application designed to help users wake up before sunrise by automatically calculating local sunrise times and scheduling alarms accordingly. It also allows users to create and manage up to five additional custom alarms through a clean and modern graphical interface.
 
 The application supports multiple countries and locations, making it useful for users in different time zones.
 
+![SunriseGuard Dashboard](screenshots/dashboard.png)
 
 ## Features
 
